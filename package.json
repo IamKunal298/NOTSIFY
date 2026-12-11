@@ -1,0 +1,14 @@
+{
+  "name": "notsify",
+  "version": "1.0.0",
+  "description": "Lightweight study notes and quick reminder board built with zero external dependencies.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
